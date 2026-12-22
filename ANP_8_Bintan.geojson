@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "ANP_8_Bintan",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "tessellate": -1, "extrude": 0, "visibility": -1, "Id": 0, "ANO": "08", "Luas": 0.38610853656 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 104.597209898941998, 0.845194155776028 ], [ 104.597316974687004, 0.845252690516816 ], [ 104.598039379048004, 0.845251262840179 ], [ 104.598030812988995, 0.84486864551053 ], [ 104.597225603384004, 0.844861507127519 ], [ 104.597209898941998, 0.845194155776028 ] ] ] } }
+]
+}
